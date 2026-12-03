@@ -14,36 +14,13 @@ Analyse diagnostique, relationnelle et prédictive des points de charge (PDC) **
 
 ---
 
-## Architecture & Flux Input / Output
-
-[MongoDB DB (Atlas): statiques + snapshots]
-                 │
-                 ▼
-       [PyCharm : pipeline_belib]
-                 │
-      ┌──────────┼──────────┐
-      ▼          ▼          ▼
- [1..5*.png] [carte.html] [belib_diagnostic_stations.csv]
-                             │
-                             ▼
-                      [Google Drive]
-                             │
-                             ▼
-                      [Google Colab]
-                    ┌────────┴────────┐
-                    ▼                 ▼
-          [Neo4j Aura Graphe]  [ML : K-Means & Régression]
-                    │                 │
-                    └────────┬────────┘
-                             ▼
-                      [Keynote Soutenance]
-
 Structure du dépôt:
 
-├── pipeline_belib.py              # Extraction et jointure des données (MongoDB Atlas)
-├── belib_charts.py                # Graphiques d'analyse par créneau et arrondissement
-├── belib_diagnostic_stations.csv  # Table de diagnostic par station « En service »
-├── carte_belib_exploitant.html    # Carte interactive Folium (calques, rayons 400 m, pop-ups)
-├── colab_neo4j_injection.ipynb    # Chargement Drive, contraintes et relations PROCHE_DE (< 400 m)
-├── colab_ml_clustering_reg.ipynb  # K-Means (coude / silhouette), profils et régressions
-└── outputs/                       # Graphiques exportés (1_*.png à 7_*.png) et CSV enrichis
+- pipeline_belib.py: Extraction et jointure des données (MongoDB Atlas)
+- belib_charts.py: Graphiques d'analyse par créneau et arrondissement
+- belib_diagnostic_stations.csv: Table de diagnostic par station « En service »
+- carte_belib_utilisateurs.html: Carte interactive Folium (calques, statuts, pop-ups)
+- carte_belib_exploitant.html: Carte interactive Folium (calques, rayons 400 m, pop-ups)
+- colab_neo4j_injection.ipynb: Chargement Drive, contraintes et relations PROCHE_DE (< 400 m)
+- colab_ml_clustering_reg.ipynb: K-Means (coude / silhouette), profils et régressions
+- outputs: Graphiques exportés (1_*.png à 7_*.png) et CSV enrichis
