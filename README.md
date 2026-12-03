@@ -1,7 +1,7 @@
 
 # Belib' — Diagnostic Opérationnel, Graphe Spatial & Aide à la Décision
 
-Analyse diagnostique, relationnelle et prédictive des points de charge (PDC) **Belib'** (« En service ») afin d'éclairer les décisions d'exploitation et d'infrastructure (création, suppression, report vers une station voisine à `< 400 m`, redimensionnement, maintenance prioritaire).
+Analyse relationnelle et prédictive des points de charge (PDC) **Belib'** (« En service ») afin d'éclairer les décisions d'exploitation et d'infrastructure (création, suppression, report vers une station voisine à `< 400 m`, redimensionnement, maintenance prioritaire).
 
 ---
 
