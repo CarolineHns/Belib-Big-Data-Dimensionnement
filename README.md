@@ -10,7 +10,7 @@ Analyse diagnostique, relationnelle et prédictive des points de charge (PDC) **
 - **Diagnostiquer l'état et l'usage du parc « En service »** : occupation moyenne, occupation au créneau de pointe (`creneau_pic`), taux de panne et écart de capacité (`nb_pdc`).
 - **Analyser la proximité spatiale (`< 400 m`)** : identifier les relais voisins possibles, les doublons potentiels et les zones isolées en tension.
 - **Modéliser des profils et des tendances** : segmentation par **K-Means** et exploration par **régression** (`Ridge` / `RandomForestRegressor`) sur les métriques d'usage et de voisinage.
-- **Restituer les résultats** : cartographie interactive (`Folium`), requêtes de graphe (`Neo4j`) et support de présentation (`Keynote`).
+- **Restituer les résultats** : cartographie interactive (`Folium`), requêtes de graphe (`Neo4j`) et support de présentation.
 
 ---
 
@@ -22,5 +22,5 @@ Structure du dépôt:
 - carte_belib_utilisateurs.html: Carte interactive Folium (calques, statuts, pop-ups)
 - carte_belib_exploitant.html: Carte interactive Folium (calques, rayons 400 m, pop-ups)
 - colab_neo4j_injection.ipynb: Chargement Drive, contraintes et relations PROCHE_DE (< 400 m)
-- colab_ml_clustering_reg.ipynb: K-Means (coude / silhouette), profils et régressions
+- colab_ml_clustering_reg.ipynb: K-Means, profils et régressions
 - outputs: Graphiques exportés (1_*.png à 7_*.png) et CSV enrichis
