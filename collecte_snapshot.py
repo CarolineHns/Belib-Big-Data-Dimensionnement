@@ -6,6 +6,18 @@ from pymongo import MongoClient
 from pymongo.server_api import ServerApi
 import requests
 
+def get_creneau(dt_paris: datetime) -> str:
+  heure = dt_paris.hour
+  if 6 <= heure < 12:
+    return "matin"
+  elif 12 <= heure < 14:
+    return "midi"
+  elif 14 <= heure < 18:
+    return "après-midi"
+  elif 18 <= heure < 22:
+    return "soir"
+  return "nuit"
+
 
 def get_creneau_affine(dt_paris: datetime) -> str:
   # Créneau horaire affiné (ex. "14h-15h") ou par demi-heure si besoin
@@ -64,6 +76,7 @@ def main():
           "id_pdc": id_pdc,
           "statut": statut,
           "timestamp": now_utc,
+          "creneau": creneau,
           "creneau_affine": creneau_affine,
           "est_weekend": est_weekend,
       })
@@ -71,8 +84,8 @@ def main():
   if docs:
     res = col_snapshots.insert_many(docs)
     print(
-        f"[{now_paris.isoformat()}] {len(res.inserted_ids)} snapshots"
-        f" insérés (créneau={creneau_affine}, weekend={est_weekend})"
+        f"[{now_paris.isoformat()}] {len(res.inserted_ids)} documents allégés insérés dans la collection 'snapshots' de MongoDB Atlas."
+        f" insérés (creneau={creneau}, créneau={creneau_affine}, est_weekend={est_weekend})"
     )
   else:
     print("Aucun snapshot à insérer.")
