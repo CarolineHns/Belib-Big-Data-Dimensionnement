@@ -1,0 +1,27 @@
+name: Collecte Snapshots Belib
+
+on:
+  schedule:
+    # Exécution toutes les 30 minutes (UTC)
+    - cron: '*/30 * * * *'
+  workflow_dispatch: # Permet aussi de lancer manuellement depuis GitHub
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v4
+
+      - name: Configurer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Installer les dépendances
+        run: pip install requests pymongo
+
+      - name: Exécuter la collecte vers MongoDB Atlas
+        env:
+          MONGO_URI: ${{ secrets.MONGO_URI }}
+        run: python collecte_snapshot.py
