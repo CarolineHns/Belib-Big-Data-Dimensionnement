@@ -19,7 +19,7 @@ jobs:
           python-version: '3.11'
 
       - name: Installer les dépendances
-        run: pip install requests pymongo
+        run: pip install pymongo requests python-dotenv
 
       - name: Exécuter la collecte vers MongoDB Atlas
         env:
