@@ -39,6 +39,7 @@ def main():
 
   now_utc = datetime.now(timezone.utc)
   now_paris = now_utc.astimezone(ZoneInfo("Europe/Paris"))
+  creneau = get_creneau(now_paris)
   creneau_affine = get_creneau_affine(now_paris)
   est_weekend = now_paris.weekday() >= 5  # Samedi (5) et Dimanche (6)
 
@@ -85,7 +86,7 @@ def main():
     res = col_snapshots.insert_many(docs)
     print(
         f"[{now_paris.isoformat()}] {len(res.inserted_ids)} documents allégés insérés dans la collection 'snapshots' de MongoDB Atlas."
-        f" insérés (creneau={creneau}, créneau={creneau_affine}, est_weekend={est_weekend})"
+        f" insérés (creneau={creneau}, créneau_affine={creneau_affine}, est_weekend={est_weekend})"
     )
   else:
     print("Aucun snapshot à insérer.")
