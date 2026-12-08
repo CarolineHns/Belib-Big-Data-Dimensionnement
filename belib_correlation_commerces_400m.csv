@@ -1,0 +1,395 @@
+cle_station,nom_station,arrondissement,adresse,lat,lon,nb_pdc,nb_releves,taux_occ_moy_pct,nb_commerces_osm_400m
+ST_FR*V75*P9001*01,Paris | Quai du Marché Neuf 4,Paris centre,4 Quai du Marché Neuf 75001 Paris,48.854057,2.34556,3,46,0.0,469
+ST_FR*V75*P9001*02,Paris | Rue de L'Amiral De Coligny 1,Paris centre,1 Rue de L'Amiral De Coligny 75001 Paris,48.86003,2.34046,3,45,24.44,382
+ST_FR*V75*P9002*01,Paris | Boulevard des Capucines 7,Paris centre,7 Boulevard des Capucines 75002 Paris,48.87063,2.33321,3,45,13.33,564
+ST_FR*V75*P9002*02,Paris | Rue Étienne Marcel 44,Paris centre,44 Rue Étienne Marcel 75002 Paris,48.86531,2.343436,3,45,28.89,799
+ST_FR*V75*P9002*03,Paris | Rue Étienne Marcel 52,Paris centre,52 Rue Étienne Marcel 75002 Paris,48.865788,2.342244,3,45,33.33,709
+ST_FR*V75*P9003*01,Paris | Rue Réaumur 5,Paris centre,5 Rue Réaumur 75003 Paris,48.86472,2.359043,3,45,8.89,857
+ST_FR*V75*P9004*02,Paris | Quai Henri IV 44,Paris centre,44 Quai Henri IV 75004 Paris,48.85023,2.3615763,3,46,8.7,135
+ST_FR*V75*P9005*02,Paris | Rue Monge 55,05e Arrondissement,55 Rue Monge 75005 Paris,48.84477,2.35242,3,43,27.91,416
+ST_FR*V75*P9005*03,Paris | Rue Saint-Jacques 34,05e Arrondissement,34 Rue Saint-Jacques 75005 Paris,48.850613,2.3453429,3,44,13.64,692
+ST_FR*V75*P9006*01,Paris | Rue Danton 7,06e Arrondissement,7 Rue Danton 75006 Paris,48.85246,2.341483,3,44,25.0,890
+ST_FR*V75*P9006*03,Paris | Rue de Rennes 66,06e Arrondissement,66 Rue de Rennes 75006 Paris,48.852127,2.331346,3,45,24.44,811
+ST_FR*V75*P9006*04,Paris | Rue de Sevres 20,06e Arrondissement,20 Rue de Sevres 75006 Paris,48.851025,2.326367,3,47,17.02,701
+ST_FR*V75*P9007*01,Paris | Avenue Bosquet 47,07e Arrondissement,47 Avenue Bosquet 75007 Paris,48.85755,2.30437,3,45,22.22,399
+ST_FR*V75*P9007*02,Paris | Avenue de Saxe 10,07e Arrondissement,10 Avenue de Saxe 75007 Paris,48.84975,2.3074996,3,44,25.0,113
+ST_FR*V75*P9007*03,Paris | Avenue de Villars 9,07e Arrondissement,9 Avenue de Villars 75007 Paris,48.852665,2.31368,3,46,21.74,67
+ST_FR*V75*P9007*04,Paris | Rue du Bac 35,07e Arrondissement,35 Rue du Bac 75007 Paris,48.857124,2.327753,3,44,9.09,498
+ST_FR*V75*P9007*05,Paris | Rue Fabert 22,07e Arrondissement,22 Rue Fabert 75007 Paris,48.860657,2.311441,3,45,24.44,117
+ST_FR*V75*P9007*06,Paris | Rue Pérignon 2,07e Arrondissement,2 Rue Pérignon 75007 Paris,48.84793,2.309952,3,43,32.56,139
+ST_FR*V75*P9008*02,Paris | Rue de Rome 72,08e Arrondissement,72 Rue de Rome 75008 Paris,48.8807,2.321369,3,46,19.57,380
+ST_FR*V75*P9008*03,Paris | Rue Louis Murat 2,08e Arrondissement,2 Rue Louis Murat 75008 Paris,48.875854,2.309542,3,44,40.91,176
+ST_FR*V75*P9008*04,Paris | Rue Pierre Charron 55,08e Arrondissement,55 Rue Pierre Charron 75008 Paris,48.86937,2.303269,3,45,8.89,338
+ST_FR*V75*P9009*01,Paris | Boulevard de Clichy 31,09e Arrondissement,31 Boulevard de Clichy 75009 Paris,48.88264,2.335728,3,45,33.33,678
+ST_FR*V75*P9011*02,Paris | Boulevard du Temple 27,Paris centre,40 Boulevard du Temple 75011 Paris,48.865097,2.36554,3,45,6.67,788
+ST_FR*V75*P9011*03,Paris | Rue Léon Frot 26,11e Arrondissement,26 Rue Léon Frot 75011 Paris,48.854664,2.387548,3,44,27.27,355
+ST_FR*V75*P9011*04,Paris | Rue Saint-Maur 94,11e Arrondissement,94 Rue Saint-Maur 75011 Paris,48.865356,2.377939,2,29,17.24,542
+ST_FR*V75*P9012*01,Paris | Avenue du General Dodds 3,12e Arrondissement,3 Avenue du General Dodds 75012 Paris,48.834084,2.405248,3,44,20.45,125
+ST_FR*V75*P9012*02,Paris | Boulevard Diderot 126,12e Arrondissement,126 Boulevard Diderot 75012 Paris,48.847446,2.38804,3,45,26.67,281
+ST_FR*V75*P9012*03,Paris | Cours de Vincennes 66,12e Arrondissement,66 Cours de Vincennes 75012 Paris,48.847218,2.404712,3,45,31.11,222
+ST_FR*V75*P9012*05,Paris | Rue Baron le Roy 53,12e Arrondissement,53 Rue Baron le Roy 75012 Paris,48.833603,2.389173,3,45,13.33,100
+ST_FR*V75*P9012*06,Paris | Rue Changarnier 4,12e Arrondissement,4 Rue Changarnier 75012 Paris,48.845264,2.411238,3,46,23.91,76
+ST_FR*V75*P9012*07,Paris | Rue Docteur Goujon 5,12e Arrondissement,5 Rue Docteur Goujon 75012 Paris,48.839947,2.397822,3,45,22.22,202
+ST_FR*V75*P9012*08,Paris | Rue Villiot 10,12e Arrondissement,10 Rue Villiot 75012 Paris,48.841206,2.3748827,3,44,27.27,20
+ST_FR*V75*P9013*01,Paris | Avenue Claude Régaud 3,13e Arrondissement,3 Avenue Claude Régaud 75013 Paris,48.822433,2.372971,3,45,17.78,74
+ST_FR*V75*P9013*02,Paris | Boulevard Vincent-Auriol 137,13e Arrondissement,137 Boulevard Vincent-Auriol 75013 Paris,48.832893,2.363025,3,45,33.33,133
+ST_FR*V75*P9013*03,Paris | Rue Berbier du Mets 21,13e Arrondissement,21 Rue Berbier du Mets 75013 Paris,48.8355,2.34965,3,46,30.43,280
+ST_FR*V75*P9013*05,Paris | Rue de Tolbiac 145,13e Arrondissement,145 Rue de Tolbiac 75013 Paris,48.82604,2.358146,3,45,6.67,264
+ST_FR*V75*P9013*06,Paris | Rue de Tolbiac 234,13e Arrondissement,234 Rue de Tolbiac 75013 Paris,48.826504,2.343366,3,44,18.18,157
+ST_FR*V75*P9013*07,Paris | Rue Regnault 118,13e Arrondissement,118 Rue Regnault 75013 Paris,48.82312,2.367798,3,45,33.33,181
+ST_FR*V75*P9014*01,Paris | Avenue du Maine 173,14e Arrondissement,173 Avenue du Maine 75014 Paris,48.83086,2.325895,3,45,24.44,446
+ST_FR*V75*P9014*03,Paris | Boulevard Edgar Quinet 9,14e Arrondissement,9 Boulevard Edgar Quinet 75014 Paris,48.841198,2.323891,3,44,22.73,391
+ST_FR*V75*P9014*04,Paris | Rue Didot 47,14e Arrondissement,47 Rue Didot 75014 Paris,48.831448,2.320052,2,31,22.58,375
+ST_FR*V75*P9015*01,Paris | Avenue Emile Zola 18,15e Arrondissement,18 Avenue Emile Zola 75015 Paris,48.846214,2.279884,3,45,48.89,169
+ST_FR*V75*P9015*02,Paris | Avenue du Maine 16/18,15e Arrondissement,16/18 Avenue du Maine 75015 Paris,48.843754,2.320272,3,46,32.61,359
+ST_FR*V75*P9015*03,Paris | Rue Antonin Mercié 2,15e Arrondissement,2 Rue Antonin Mercié 75015 Paris,48.828453,2.300643,3,45,22.22,61
+ST_FR*V75*P9015*04,Paris | Rue de la Convention 99,15e Arrondissement,99 Rue de la Convention 75015 Paris,48.841663,2.286931,3,44,13.64,216
+ST_FR*V75*P9015*06,Paris | Rue Desnouettes 55,15e Arrondissement,55 Rue Desnouettes 75015 Paris,48.83571,2.286912,3,45,26.67,217
+ST_FR*V75*P9015*07,Paris | Rue Theophraste Renaudot 21,15e Arrondissement,21 Rue Theophraste Renaudot 75015 Paris,48.841286,2.296744,3,45,28.89,324
+ST_FR*V75*P9016*01,Paris | Avenue de la Grande Armée 77,16e Arrondissement,77 Avenue de la Grande Armée 75016 Paris,48.876163,2.286403,3,45,24.44,182
+ST_FR*V75*P9016*02,Paris | Avenue d'Iéna 37,16e Arrondissement,37 Avenue d'Iéna 75016 Paris,48.86851,2.295469,2,30,66.67,135
+ST_FR*V75*P9016*03,Paris | Avenue Henri Martin 101,16e Arrondissement,101 Avenue Henri Martin 75016 Paris,48.8636,2.27153,3,45,35.56,68
+ST_FR*V75*P9016*04,Paris | Avenue Marcel Doret 4,16e Arrondissement,4 Avenue Marcel Doret 75016 Paris,48.837055,2.259932,3,45,44.44,115
+ST_FR*V75*P9016*06,Paris | Avenue Victor Hugo 45,16e Arrondissement,45 Avenue Victor Hugo 75016 Paris,48.871464,2.289894,3,44,31.82,131
+ST_FR*V75*P9016*07,Paris | Boulevard Emile Augier 12,16e Arrondissement,12 Boulevard Emile Augier 75016 Paris,48.859184,2.273944,3,44,68.18,222
+ST_FR*V75*P9016*08,Paris | Boulevard Murat 15,16e Arrondissement,15 Boulevard Murat 75016 Paris,48.846653,2.258213,3,45,40.0,92
+ST_FR*V75*P9016*09,Paris | Rue Chardon Lagache 2,16e Arrondissement,2 Rue Chardon Lagache 75016 Paris,48.84676,2.268339,3,45,24.44,188
+ST_FR*V75*P9017*01,Paris | Avenue de la Porte de Villiers 2,17e Arrondissement,2 Avenue de la Porte de Villiers 75017 Paris,48.88328,2.286938,3,46,15.22,148
+ST_FR*V75*P9017*04,Paris | Boulevard de Courcelles 12,17e Arrondissement,12 Boulevard de Courcelles 75017 Paris,48.88117,2.313751,3,45,24.44,362
+ST_FR*V75*P9017*05,Paris | Rue de Courcelles 83,17e Arrondissement,83 Rue de Courcelles 75017 Paris,48.879654,2.302442,3,45,37.78,273
+ST_FR*V75*P9017*06,Paris | Rue de Rome 81,17e Arrondissement,81 Rue de Rome 75017 Paris,48.882717,2.319768,3,46,23.91,561
+ST_FR*V75*P9018*02,Paris | Rue Caulaincourt 103,18e Arrondissement,103 Rue Caulaincourt 75018 Paris,48.889732,2.33891,3,45,15.56,294
+ST_FR*V75*P9018*03,Paris | Rue des Poissonniers 150,18e Arrondissement,150 Rue des Poissonniers 75018 Paris,48.89767,2.352758,3,46,2.17,25
+ST_FR*V75*P9018*04,Paris | Rue Ordener 110,18e Arrondissement,110 Rue Ordener 75018 Paris,48.89311,2.34066,3,45,13.33,304
+ST_FR*V75*P9018*05,Paris | Rue Ordener 27,18e Arrondissement,27 Rue Ordener 75018 Paris,48.89061,2.35423,3,45,15.56,278
+ST_FR*V75*P9019*01,Paris | Avenue de Flandre 10,19e Arrondissement,10 Avenue de Flandre 75019 Paris,48.88472,2.369961,3,44,2.27,302
+ST_FR*V75*P9019*02,Paris | Boulevard Sérurier 54,19e Arrondissement,54 Boulevard Sérurier 75019 Paris,48.88042,2.398476,3,46,13.04,56
+ST_FR*V75*P9019*04,Paris | Rue Adolphe Mille 9,19e Arrondissement,9 Rue Adolphe Mille 75019 Paris,48.88842,2.388149,3,45,11.11,156
+ST_FR*V75*P9019*05,Paris | Rue de Crimée 14,19e Arrondissement,14 Rue de Crimée 75019 Paris,48.8778,2.39182,3,45,0.0,172
+ST_FR*V75*P9020*01,Paris | Avenue du Père Lachaise 13,20e Arrondissement,13 Avenue du Père Lachaise 75020 Paris,48.86424,2.397724,3,45,17.78,211
+ST_FR*V75*P9020*05,Paris | Rue Louis Lumière 104,20e Arrondissement,104 Rue Louis Lumière 75020 Paris,48.863766,2.41177,3,46,26.09,41
+ST_FR*V75*PHBSAE*PDA,Paris | SAEMES Parking Porte d'Auteuil,16e Arrondissement,1-3 Av. du Général Sarrail 75016 Paris,48.846973,2.2558389,15,226,4.87,48
+ST_FR*V75*PHBSAG*LOB,Paris | SAGS Parking Lobau,Paris centre,4 Rue de Lobau 75004 Paris,48.856796,2.3538697,21,313,9.58,733
+ST_FR*V75*PHBSAI*AUG,Paris | SAEMES Parking Saint-Augustin,08e Arrondissement,18 rue Laborde 75008 PARIS,48.87577,2.320347,15,225,24.89,337
+ST_FR*V75*PPX01*01,Paris | Rue Saint Roch 3,Paris centre,3 Saint Roch 75001 Paris,48.864292,2.3314855,4,59,61.02,483
+ST_FR*V75*PPX01*02,Paris | Rue Jean-Jacques Rousseau 62,Paris centre,62 Jean-Jacques Rousseau 75001 Paris,48.86409,2.3437343,3,45,82.22,955
+ST_FR*V75*PPX01*03,Paris | Rue Bertin Poirée 14,Paris centre,14 Rue Bertin Poirée 75001 Paris,48.85881,2.3449502,6,87,41.38,617
+ST_FR*V75*PPX01*04,Paris | Rue des Pyramides 12,Paris centre,12 Rue des Pyramides 75001 Paris,48.86486,2.3329713,6,91,79.12,651
+ST_FR*V75*PPX01*05,Paris | Rue des Croix des Petits Champs 4,Paris centre,4 Rue des Croix des Petits Champs 75001 Paris,48.862465,2.3393006,4,61,81.97,472
+ST_FR*V75*PPX02*01,Paris | Rue Notre-Dame des Victoires 21,Paris centre,21 Rue Notre-Dame des Victoires 75002 Paris,48.869698,2.3423247,4,61,57.38,569
+ST_FR*V75*PPX02*02,Paris | Rue d'Alexandrie 7,Paris centre,7 Rue d'Alexandrie 75002 Paris,48.868008,2.3508835,4,60,63.33,951
+ST_FR*V75*PPX02*03,Paris | Rue Vivienne 43,Paris centre,43 Rue Vivienne 75002 Paris,48.870564,2.3408933,4,58,79.31,506
+ST_FR*V75*PPX02*05,Paris | Rue Etienne Marcel  36,Paris centre,36 Rue Etienne Marcel 75002 Paris,48.86502,2.344388,5,75,74.67,916
+ST_FR*V75*PPX02*06,Paris | Rue de la Paix 24,Paris centre,24 Rue de la Paix 75002 Paris,48.869926,2.3320835,5,78,64.1,588
+ST_FR*V75*PPX02*07,Paris | Rue d'Uzès 1,Paris centre,1 Rue d'Uzès 75002 Paris,48.870422,2.3454537,5,77,67.53,712
+ST_FR*V75*PPX02*08,Paris | Rue Dalayrac 19,Paris centre,19 Rue Dalayrac 75002 Paris,48.86818,2.335097,5,75,70.67,755
+ST_FR*V75*PPX03*01,Paris | Rue Saint-Martin 204,Paris centre,204 Rue Saint-Martin 75003 Paris,48.86334,2.3526978,4,60,60.0,1124
+ST_FR*V75*PPX03*02,Paris | Place de la République 17,Paris centre,17 Place de la République 75003 Paris,48.86745,2.3630073,4,60,48.33,674
+ST_FR*V75*PPX03*03,Paris | Boulevard Beaumarchais 87,Paris centre,87 Boulevard Beaumarchais 75003 Paris,48.858967,2.36738,6,89,53.93,557
+ST_FR*V75*PPX03*06,Paris | Rue de Turenne 98,Paris centre,98 Rue de Turenne 75003 Paris,48.86235,2.3648512,5,75,76.0,812
+ST_FR*V75*PPX04*01,Paris | Quai aux Fleurs 23,Paris centre,23 Quai aux Fleurs 75004 Paris,48.854847,2.3505278,4,58,67.24,266
+ST_FR*V75*PPX04*02,Paris | Rue François Miron 80,Paris centre,80 Rue François Miron 75004 Paris,48.855366,2.3591938,5,75,54.67,804
+ST_FR*V75*PPX04*03,Paris | Rue Malher 13,Paris centre,13 Rue Malher 75004 Paris,48.85648,2.361378,3,42,45.24,879
+ST_FR*V75*PPX04*04,Paris | Boulevard Bourdon 9,Paris centre,9 Boulevard Bourdon 75004 Paris,48.848423,2.366004,6,89,39.33,128
+ST_FR*V75*PPX04*05,Paris | Quai de Béthune 36,Paris centre,36 Quai de Béthune 75004 Paris,48.851254,2.3564553,5,77,44.16,228
+ST_FR*V75*PPX04*06,Paris | Quai du Marché Neuf 8,Paris centre,8 Quai du Marché Neuf 75004 Paris,48.8542,2.345341,6,91,34.07,462
+ST_FR*V75*PPX04*07,Paris | Rue du Temple 36,Paris centre,36 Rue du Temple 75004 Paris,48.85967,2.3542652,4,61,39.34,908
+ST_FR*V75*PPX04*08,Paris | Rue Sainte-Croix de la Bretonnerie 37,Paris centre,37 Rue Sainte-Croix de la Bretonnerie 75004 Paris,48.858505,2.3543751,4,60,48.33,894
+ST_FR*V75*PPX04*09,Paris | Rue Neuve Saint-Pierre 2,Paris centre,2 Rue Neuve Saint-Pierre 75004 Paris,48.853573,2.363958,5,75,65.33,580
+ST_FR*V75*PPX05*01,Paris | Quai de la Tournelle 21,05e Arrondissement,21 Quai de la Tournelle 75005 Paris,48.850033,2.354431,4,60,45.0,357
+ST_FR*V75*PPX05*03,Paris | Rue Clovis  20,05e Arrondissement,20 Rue Clovis 75005 Paris,48.846325,2.348415,3,47,42.55,466
+ST_FR*V75*PPX05*04,Paris | Rue Monge  99,05e Arrondissement,99 Rue Monge 75005 Paris,48.84116,2.352454,5,76,51.32,449
+ST_FR*V75*PPX05*05,Paris | bis Rue Valette 2,05e Arrondissement,2 bis Rue Valette 75005 Paris,48.848,2.3469365,7,105,37.14,560
+ST_FR*V75*PPX05*07,Paris | Rue Dante 1,05e Arrondissement,1 Rue Dante 75005 Paris,48.851387,2.3472476,4,60,41.67,662
+ST_FR*V75*PPX05*08,Paris | Rue Gay-Lussac 66,05e Arrondissement,66 Rue Gay-Lussac 75005 Paris,48.842007,2.3430684,5,75,77.33,212
+ST_FR*V75*PPX05*09,Paris | Rue Monge 58,05e Arrondissement,58 Rue Monge 75005 Paris,48.84443,2.3522773,5,76,65.79,416
+ST_FR*V75*PPX05*10,Paris | Rue Paul Painlevé 7,05e Arrondissement,7 Rue Paul Painlevé 75005 Paris,48.849903,2.3444285,5,78,61.54,752
+ST_FR*V75*PPX05*11,Paris | Rue Monge 112,05e Arrondissement,112 Rue Monge 75005 Paris,48.839275,2.3507414,6,91,26.37,453
+ST_FR*V75*PPX05*12,Paris | Rue Linnée 18,05e Arrondissement,18 Rue Linnée 75005 Paris,48.845257,2.3548336,7,105,49.52,280
+ST_FR*V75*PPX05*13,Paris | Rue Henri Barbusse 25,05e Arrondissement,25 Rue Henri Barbusse 75005 Paris,48.8415,2.338973,5,74,45.95,197
+ST_FR*V75*PPX06*01,Paris | Rue Lobineau 9,06e Arrondissement,9 Rue Lobineau 75006 Paris,48.8516,2.3361368,5,75,66.67,849
+ST_FR*V75*PPX06*02,Paris | Rue Danton 8,06e Arrondissement,8 Rue Danton 75006 Paris,48.85262,2.342107,6,89,39.33,826
+ST_FR*V75*PPX06*03,Paris | Rue Mayet  2,06e Arrondissement,2 Rue Mayet 75006 Paris,48.84737,2.3182092,4,59,69.49,241
+ST_FR*V75*PPX06*04,Paris | Rue de Bérite 3,06e Arrondissement,3 Rue de Bérite 75006 Paris,48.847874,2.3239782,5,75,4.0,529
+ST_FR*V75*PPX06*05,Paris | Rue Jacques Callot 5,06e Arrondissement,5 Rue Jacques Callot 75006 Paris,48.855206,2.337108,4,61,62.3,767
+ST_FR*V75*PPX06*06,Paris | Rue de Fleurus 2,06e Arrondissement,2 Rue de Fleurus 75006 Paris,48.847107,2.332121,6,88,73.86,283
+ST_FR*V75*PPX06*07,Paris | Rue du Four 38,06e Arrondissement,38 Rue du Four 75006 Paris,48.85245,2.3314662,4,61,77.05,842
+ST_FR*V75*PPX06*08,Paris | Rue Péguy 2,06e Arrondissement,2 Rue Péguy 75006 Paris,48.843006,2.3280363,6,89,57.3,481
+ST_FR*V75*PPX06*09,Paris | Rue de Rennes 105,06e Arrondissement,105 Rue de Rennes 75006 Paris,48.84896,2.328735,4,59,42.37,643
+ST_FR*V75*PPX06*10,Paris | Rue Joseph Bara 15,06e Arrondissement,15 Rue Joseph Bara 75006 Paris,48.84189,2.333149,5,73,54.79,291
+ST_FR*V75*PPX06*11,Paris | Rue Michelet 6,06e Arrondissement,6 Rue Michelet 75006 Paris,48.842564,2.3363895,7,105,49.52,167
+ST_FR*V75*PPX06*47,Paris |  39 rue Notre-Dame des Champs,06e Arrondissement,39 rue Notre-Dame des Champs 75006 Paris,48.844933,2.3292086,3,45,46.67,446
+ST_FR*V75*PPX07*01,Paris | Rue Chanaleilles 1,07e Arrondissement,1 Rue Chanaleilles 75007 Paris,48.85304,2.3190124,6,90,45.56,110
+ST_FR*V75*PPX07*02,Paris | Avenue Bosquet  41,07e Arrondissement,41 Avenue Bosquet 75007 Paris,48.858295,2.3041859,5,78,71.79,398
+ST_FR*V75*PPX07*03,Paris | Rue Constantine  25,07e Arrondissement,25 Rue Constantine 75007 Paris,48.858727,2.314834,5,76,84.21,73
+ST_FR*V75*PPX07*04,Paris | Avenue de Ségur  55,07e Arrondissement,55 Avenue de Ségur 75007 Paris,48.849297,2.3077698,6,90,46.67,121
+ST_FR*V75*PPX07*05,Paris | Rue Duroc  2,07e Arrondissement,2 Rue Duroc 75007 Paris,48.84828,2.315725,7,104,53.85,153
+ST_FR*V75*PPX07*06,Paris | Rue de Bellechasse 5,07e Arrondissement,5 Rue de Bellechasse 75007 Paris,48.85988,2.3245049,5,74,47.3,185
+ST_FR*V75*PPX07*07,Paris | Boulevard de la Tour-Maubourg 76,07e Arrondissement,76 Boulevard de la Tour-Maubourg 75007 Paris,48.856014,2.3097644,6,91,43.96,188
+ST_FR*V75*PPX07*08,Paris | Avenue de la Bourdonnais 45,07e Arrondissement,45 Avenue de la Bourdonnais 75007 Paris,48.85807,2.299582,6,91,61.54,237
+ST_FR*V75*PPX07*09,Paris | Rue du Bac 142,07e Arrondissement,142 Rue du Bac 75007 Paris,48.85082,2.3237967,5,75,66.67,471
+ST_FR*V75*PPX07*10,Paris | Avenue Duquesne 26,07e Arrondissement,26 Avenue Duquesne 75007 Paris,48.851128,2.3106372,6,91,60.44,79
+ST_FR*V75*PPX07*11,Paris | Rue Ernest Psichari 13,07e Arrondissement,13 Rue Ernest Psichari 75007 Paris,48.85617,2.308076,5,74,52.7,274
+ST_FR*V75*PPX07*12,Paris | place du Président Mithouard 6,07e Arrondissement,6 place du Président Mithouard 75007 Paris,48.851284,2.312916,6,89,53.93,80
+ST_FR*V75*PPX07*13,Paris | Rue de Grenelle  152,07e Arrondissement,152 Rue de Grenelle 75007 Paris,48.85806,2.310588,6,90,53.33,210
+ST_FR*V75*PPX07*14,Paris | Rue de Martignac 2,07e Arrondissement,2 Rue de Martignac 75007 Paris,48.859367,2.3195393,6,90,74.44,91
+ST_FR*V75*PPX07*15,Paris | Boulevard des Invalides  21,07e Arrondissement,21 Boulevard des Invalides 75007 Paris,48.85582,2.3152447,6,88,36.36,35
+ST_FR*V75*PPX07*16,Paris | Rue Jean Nicot 10,07e Arrondissement,10 Rue jean Nicot 75007 Paris,48.86113,2.3069868,4,60,81.67,178
+ST_FR*V75*PPX07*17,Paris | boulevard Saint-Germain 188,07e Arrondissement,188 boulevard Saint -Germain 75007 Paris,48.85461,2.329982,5,75,72.0,809
+ST_FR*V75*PPX07*50,Paris | Av.Emile Deschanel 15,07e Arrondissement,15 Av.Emile Deschanel 75007 Paris,48.855835,2.3022223,5,74,39.19,295
+ST_FR*V75*PPX07*52,Paris | Avenue Bosquet 81,07e Arrondissement,81 Avenue Bosquet 75007 Paris,48.85526,2.3055363,6,92,36.96,254
+ST_FR*V75*PPX08*01,Paris | Rue Pierre Charron  62,08e Arrondissement,62 Rue Pierre Charron 75008 Paris,48.869644,2.3036203,4,60,66.67,343
+ST_FR*V75*PPX08*02,Paris | Rue Chateaubriand 19,08e Arrondissement,19 Rue du Chateaubriand 75008 Paris,48.873478,2.3008885,6,89,69.66,232
+ST_FR*V75*PPX08*05,Paris | Avenue de Friedland 42,08e Arrondissement,42 Avenue de Friedland 75008 Paris,48.874165,2.2976358,4,60,58.33,181
+ST_FR*V75*PPX08*06,Paris | Rue de Rome 46,08e Arrondissement,46 Rue de Rome 75008 Paris,48.87839,2.3225684,5,74,64.86,322
+ST_FR*V75*PPX08*07,Paris | Rue de Rome  73,08e Arrondissement,73 Rue de Rome 75008 Paris,48.881832,2.32056,6,90,62.22,462
+ST_FR*V75*PPX08*08,Paris | Boulevard des Batignolles 9,08e Arrondissement,9 Boulevard des Batignolles 75008 Paris,48.883015,2.325922,4,60,56.67,487
+ST_FR*V75*PPX08*09,Paris | Rue Francois 1er 7,08e Arrondissement,7 Rue Francois 1er 75008 Paris,48.865772,2.308419,7,106,71.7,99
+ST_FR*V75*PPX08*10,Paris | Rue de Courcelles 69,08e Arrondissement,69 Rue de Courcelles 75008 Paris,48.87835,2.3044934,7,103,70.87,198
+ST_FR*V75*PPX08*11,Paris | Rue la Boétie 37,08e Arrondissement,37 Rue la Boétie 75008 Paris,48.8737,2.314663,6,89,74.16,288
+ST_FR*V75*PPX08*12,Paris | Rue de Berri 10,08e Arrondissement,10 Rue de Berri 75008 Paris,48.872448,2.3041663,6,91,54.95,366
+ST_FR*V75*PPX08*13,Paris | Rue François 1er 38,08e Arrondissement,38 Rue François 1er 75008 Paris,48.86821,2.3046348,6,88,76.14,287
+ST_FR*V75*PPX08*14,Paris | Avenue George V 44,08e Arrondissement,44 Avenue George V 75008 Paris,48.87057,2.301121,6,92,57.61,306
+ST_FR*V75*PPX08*15,Paris | Rue de Liège 24,08e Arrondissement,24 Rue de Liège 75008 Paris,48.879597,2.3263307,6,90,60.0,348
+ST_FR*V75*PPX08*16,Paris | Avenue de Messine  12,08e Arrondissement,12 Avenue de Messine 75008 Paris,48.87593,2.314194,5,75,72.0,244
+ST_FR*V75*PPX08*17,Paris | Avenue Matignon 2,08e Arrondissement,2 Avenue Matignon 75008 Paris,48.87006,2.312597,6,89,80.9,223
+ST_FR*V75*PPX08*19,Paris | Rue de Monceau 43,08e Arrondissement,43 Rue de Monceau 75008 Paris,48.877834,2.310832,6,90,66.67,121
+ST_FR*V75*PPX08*20,Paris | Rue de Courcelles 40,08e Arrondissement,40 Rue de Courcelles 75008 Paris,48.876186,2.3082976,6,91,70.33,169
+ST_FR*V75*PPX08*21,Paris | Rue Tronchet 19,08e Arrondissement,19 Rue Tronchet 75008 Paris,48.87236,2.326167,6,91,72.53,601
+ST_FR*V75*PPX08*49,Paris | rue d'Artois  11,08e Arrondissement,11 rue d'Artois 75008 Paris,48.87301,2.3077497,5,75,69.33,371
+ST_FR*V75*PPX08*53,Paris | Rue Saint-Honoré 422,08e Arrondissement,422 Rue Saint-Honoré 75008 Paris,48.86832,2.323689,5,75,40.0,436
+ST_FR*V75*PPX09*02,Paris | Rue de Chateaudun  21,09e Arrondissement,21 Rue de Chateaudun 75009 Paris,48.87592,2.3382897,3,46,52.17,565
+ST_FR*V75*PPX09*03,Paris | Rue d'Aumale  28,09e Arrondissement,28 Rue d'Aumale 75009 Paris,48.878643,2.3347774,4,61,63.93,500
+ST_FR*V75*PPX09*04,Paris | Rue Victor Massé 35,09e Arrondissement,35 Rue Victor Massé 75009 Paris,48.88109,2.336666,3,44,38.64,582
+ST_FR*V75*PPX09*05,Paris | Rue de la Chaussée d'Antin 5,09e Arrondissement,5 Rue de la Chaussée d'Antin 75009 Paris,48.871643,2.3338861,5,73,58.9,531
+ST_FR*V75*PPX09*06,Paris | Rue du conservatoire 13,09e Arrondissement,13 Rue du conservatoire 75009 Paris,48.87359,2.3466527,6,92,61.96,629
+ST_FR*V75*PPX09*07,Paris | boulevard de la Madeleine  8,09e Arrondissement,8 boulevard de la Madeleine 75009 Paris,48.86972,2.326691,4,59,77.97,665
+ST_FR*V75*PPX09*08,Paris | boulevard Rochechouart 31,09e Arrondissement,31 boulevard Rochechouart 75009 Paris,48.882973,2.345487,7,107,31.78,494
+ST_FR*V75*PPX09*09,Paris | Rue la Fayette 56,09e Arrondissement,56 Rue la Fayette 75009 Paris,48.875465,2.342083,6,90,68.89,689
+ST_FR*V75*PPX09*11,Paris | Rue Milton 12,09e Arrondissement,12 Rue Milton 75009 Paris,48.87772,2.3409176,5,75,57.33,660
+ST_FR*V75*PPX09*12,Paris | Rue Paul Escudier  2,09e Arrondissement,2 Rue Paul Escudier 75009 Paris,48.880642,2.3317475,5,75,72.0,512
+ST_FR*V75*PPX09*13,PARIS | Rue de la Victoire 76,09e Arrondissement,76 Rue de la Victoire 75009 PARIS,48.875435,2.332551,4,60,85.0,470
+ST_FR*V75*PPX09*51,Paris | avenue Trudaine 26,09e Arrondissement,26 avenue Trudaine 75009 Paris,48.881023,2.3410876,5,74,37.84,599
+ST_FR*V75*PPX10*01,Paris | Rue Pierre Chausson 1,10e Arrondissement,1 Rue Pierre Chausson 75010 Paris,48.87026,2.3600461,4,60,63.33,828
+ST_FR*V75*PPX10*02,Paris | Rue Sibour 2,10e Arrondissement,2 Rue Sibour 75010 Paris,48.875076,2.3587236,5,75,37.33,468
+ST_FR*V75*PPX10*03,Paris | Avenue Richerand 11,10e Arrondissement,11 Avenue Richerand 75010 Paris,48.87237,2.366288,7,103,33.98,380
+ST_FR*V75*PPX10*05,Paris | Rue Beaurepaire 31,10e Arrondissement,31 Rue Beaurepaire 75010 Paris,48.87119,2.364206,6,90,40.0,516
+ST_FR*V75*PPX10*07,Paris | Rue du Château Landon 24,10e Arrondissement,24 Rue du Château Landon 75010 Paris,48.881493,2.362957,5,75,62.67,541
+ST_FR*V75*PPX10*08,Paris | Rue de Metz 6,10e Arrondissement,6 Rue de Metz 75010 Paris,48.87081,2.354076,4,60,45.0,833
+ST_FR*V75*PPX10*09,Paris | boulevard de la Villette  55,10e Arrondissement,55 boulevard de la Villette 75010 Paris,48.87565,2.372715,5,74,44.59,295
+ST_FR*V75*PPX10*10,Paris | Rue de Paradis  28,10e Arrondissement,28 Rue de Paradis 75010 Paris,48.875076,2.352321,6,91,57.14,631
+ST_FR*V75*PPX10*11,Paris | Rue Rocroy 15,10e Arrondissement,15 Rue Rocroy 75010 Paris,48.880123,2.3509617,4,58,50.0,478
+ST_FR*V75*PPX10*12,Paris | Rue du Faubourg Saint-Denis 91,10e Arrondissement,91 Rue du Faubourg Saint-Denis 75010 Paris,48.87407,2.3551424,3,44,40.91,658
+ST_FR*V75*PPX10*13,Paris | Rue du Faubourg Poissonnière 64,10e Arrondissement,64 Rue du Faubourg Poissonnière 75010 Paris,48.87517,2.348162,4,60,71.67,533
+ST_FR*V75*PPX11*01,Paris | Avenue Ledru Rollin 155,11e Arrondissement,155 Avenue Ledru Rollin 75011 Paris,48.855328,2.378338,7,103,38.83,561
+ST_FR*V75*PPX11*02,Paris | Rue de la Roquette  162,11e Arrondissement,162 Rue de la Roquette 75011 Paris,48.858604,2.384125,7,105,58.1,392
+ST_FR*V75*PPX11*04,Paris | Avenue Philippe Auguste 126,11e Arrondissement,126 Avenue Philippe Auguste 75011 Paris,48.857796,2.390264,5,76,38.16,211
+ST_FR*V75*PPX11*05,Paris | Boulevard Voltaire  8,11e Arrondissement,8 Boulevard Voltaire 75011 Paris,48.865765,2.3664377,3,45,51.11,682
+ST_FR*V75*PPX11*06,Paris | Boulevard Richard Lenoir 63,11e Arrondissement,63 Boulevard Richard Lenoir 75011 Paris,48.86023,2.3719914,6,90,51.11,418
+ST_FR*V75*PPX11*07,Paris | Rue du Commandant Lamy 2,11e Arrondissement,2 Rue du Commandant Lamy 75011 Paris,48.85579,2.374203,4,58,43.1,615
+ST_FR*V75*PPX11*08,Paris | Boulevard Richard Lenoir 36,11e Arrondissement,36 Boulevard Richard Lenoir 75011 Paris,48.857258,2.37139,4,60,38.33,515
+ST_FR*V75*PPX11*09,Paris | Avenue de Taillebourg 2,11e Arrondissement,2 Avenue de Taillebourg 75011 Paris,48.84948,2.397761,6,89,47.19,350
+ST_FR*V75*PPX11*10,Paris | Rue Saint-Maur 36,11e Arrondissement,36 Rue Saint-Maur 75011 Paris,48.861534,2.3809278,4,60,56.67,447
+ST_FR*V75*PPX11*11,Paris | Rue Faidherbe 27,11e Arrondissement,27 Rue Faidherbe 75011 Paris,48.852573,2.3830369,5,76,80.26,467
+ST_FR*V75*PPX11*12,Paris | Bis Avenue Parmentier 125,11e Arrondissement,125 Bis Avenue Parmentier 75011 Paris,48.86908,2.371679,6,90,67.78,594
+ST_FR*V75*PPX11*15,Paris | Avenue Ledru Rollin 104,11e Arrondissement,104 Avenue Ledru Rollin 75011 Paris,48.85189,2.376434,5,73,58.9,657
+ST_FR*V75*PPX11*16,Paris | Rue Roubo 1,11e Arrondissement,1 Rue Roubo 75011 Paris,48.849968,2.387246,5,74,55.41,379
+ST_FR*V75*PPX11*17,Paris | Boulevard Richard Lenoir 110,11e Arrondissement,110 Boulevard Richard Lenoir 75011 Paris,48.864063,2.3713984,6,91,52.75,611
+ST_FR*V75*PPX11*18,Paris | avenue de la République 105,11e Arrondissement,105 avenue de la République 75011 Paris,48.86322,2.3862243,5,74,52.7,194
+ST_FR*V75*PPX11*19,Paris | avenue Philippe Auguste 86,11e Arrondissement,86-88 Avenue Philippe Auguste 75011 Paris,48.85526,2.3919823,5,74,51.35,238
+ST_FR*V75*PPX11*55,Paris | boulevard Richard Lenoir 8,11e Arrondissement,8 boulevard Richard Lenoir 75011 Paris,48.85447,2.37017,5,74,22.97,602
+ST_FR*V75*PPX12*02,Paris | Rue du Charolais 2,12e Arrondissement,2 Rue du Charolais 75012 Paris,48.83919,2.387853,6,90,34.44,176
+ST_FR*V75*PPX12*04,Paris | Rue de Charenton  251,12e Arrondissement,251 Rue de Charenton 75012 Paris,48.83641,2.3922555,5,77,61.04,232
+ST_FR*V75*PPX12*05,Paris | Boulevard Diderot 73,12e Arrondissement,73 Boulevard Diderot 75012 Paris,48.84733,2.3856323,5,76,69.74,298
+ST_FR*V75*PPX12*06,Paris | Avenue de Saint-Mandé 94,12e Arrondissement,94 Avenue de Saint-Mandé 75012 Paris,48.8444,2.407044,6,91,71.43,163
+ST_FR*V75*PPX12*07,Paris | Boulevard de la Bastille 20,12e Arrondissement,20 Boulevard de la Bastille 75012 Paris,48.84837,2.367915,4,59,57.63,179
+ST_FR*V75*PPX12*08,Paris | Rue Fabre d'Églantine 2,12e Arrondissement,2 Rue Fabre d'Églantine 75012 Paris,48.845577,2.3953738,5,76,50.0,131
+ST_FR*V75*PPX12*09,Paris | Avenue Ledru Rollin 20,12e Arrondissement,20 Avenue Ledru Rollin 75012 Paris,48.84652,2.3692153,6,91,39.56,225
+ST_FR*V75*PPX12*10,Paris | Avenue Émile Laurent 1,12e Arrondissement,1 Avenue Émile Laurent 75012 Paris,48.84071,2.409631,7,105,20.95,35
+ST_FR*V75*PPX12*11,Paris | Rue Antoine-Julien Henard 3,12e Arrondissement,3 Rue Henard 75012 Paris,48.84154,2.389211,6,89,48.31,223
+ST_FR*V75*PPX12*12,Paris | Rue des Pirogues de Bercy 44,12e Arrondissement,44 Rue des Pirogues de Bercy 75012 Paris,48.833412,2.388111,7,105,23.81,75
+ST_FR*V75*PPX12*13,Paris | cours de Vincennes 120,12e Arrondissement,120 cours de Vincennes 75012 Paris,48.846306,2.410751,4,59,49.15,99
+ST_FR*V75*PPX12*14,Paris | boulevard de Picpus 7,12e Arrondissement,7 boulevard de Picpus 75012 Paris,48.840687,2.400428,7,104,32.69,172
+ST_FR*V75*PPX12*15,Paris | Rue Claude Decaen 26,12e Arrondissement,26 Rue Claude Decaen 75012 Paris,48.83519,2.4002905,7,106,55.66,202
+ST_FR*V75*PPX12*16,Paris | Rue de Pommard 7,12e Arrondissement,7 Rue de Pommard 75012 Paris,48.835518,2.3850355,4,60,51.67,79
+ST_FR*V75*PPX12*17,Paris | ter Rue de Picpus 122,12e Arrondissement,122 ter Rue de Picpus 75012 Paris,48.837315,2.4022446,6,91,58.24,242
+ST_FR*V75*PPX12*18,Paris | boulevard de Bercy 5,12e Arrondissement,5 boulevard de Bercy 75012 Paris,48.84036,2.378739,7,107,33.64,42
+ST_FR*V75*PPX12*20,Paris | Rue de Bercy 88,12e Arrondissement,88 Rue de Bercy 75012 Paris,48.838615,2.3818836,5,75,62.67,40
+ST_FR*V75*PPX13*01,Paris | Rue Nationale  77,13e Arrondissement,77 Rue Nationale 75013 Paris,48.826855,2.3665764,5,74,70.27,240
+ST_FR*V75*PPX13*02,Paris | Rue de Chevaleret 131,13e Arrondissement,131 Rue de Chevaleret 75013 Paris,48.83186,2.372548,7,105,48.57,141
+ST_FR*V75*PPX13*04,Paris | Boulevard Arago 52,13e Arrondissement,52 Boulevard Arago 75013 Paris,48.835163,2.3446052,5,76,34.21,147
+ST_FR*V75*PPX13*06,Paris | Rue Darmesteter 12,13e Arrondissement,12 Rue Darmesteter 75013 Paris,48.82315,2.3753989,6,89,39.33,66
+ST_FR*V75*PPX13*07,Paris | Rue Bobillot 16,13e Arrondissement,16 Rue Bobillot 75013 Paris,48.82958,2.3537664,6,90,46.67,261
+ST_FR*V75*PPX13*10,Paris | Rue Fernand Braudel 21,13e Arrondissement,21 Rue Fernand Braudel 75013 Paris,48.83623,2.3724644,4,60,55.0,54
+ST_FR*V75*PPX13*11,Paris | Rue des Frigos 24,13e Arrondissement,24 Rue des Frigos 75013 Paris,48.83171,2.379246,6,89,46.07,85
+ST_FR*V75*PPX13*12,Paris | Rue Gouthière 12,13e Arrondissement,12 Rue Gouthière 75013 Paris,48.820423,2.3512075,6,90,34.44,44
+ST_FR*V75*PPX13*13,Paris | Rue Vulpian 24,13e Arrondissement,24 Rue Vulpian 75013 Paris,48.83105,2.3460584,6,90,46.67,135
+ST_FR*V75*PPX13*14,Paris | Rue Marie-Andrée Lagroua Weil-Halle 2,13e Arrondissement,2 Rue Marie-Andrée Lagroua Weil-Halle 75013 Paris,48.82764,2.3810866,4,59,54.24,61
+ST_FR*V75*PPX13*15,Paris | Rue de Tolbiac 245,13e Arrondissement,245 Rue de Tolbiac 75013 Paris,48.826233,2.34245,6,88,47.73,146
+ST_FR*V75*PPX13*16,Paris | Rue de Tolbiac 147,13e Arrondissement,147 Rue de Tolbiac 75013 Paris,48.826084,2.358049,6,90,44.44,262
+ST_FR*V75*PPX13*17,Paris | Rue de Tolbiac 41,13e Arrondissement,41 Rue de Tolbiac 75013 Paris,48.827972,2.372195,6,89,61.8,234
+ST_FR*V75*PPX13*18,Paris | boulevard Vincent Auriol 143,13e Arrondissement,143 boulevard Vincent Auriol 75013 Paris,48.832825,2.36241,6,90,54.44,138
+ST_FR*V75*PPX13*19,Paris | Rue Jeanne D'Arc 157,13e Arrondissement,157 Rue Jeanne D'Arc 75013 Paris,48.83656,2.3592348,3,45,71.11,169
+ST_FR*V75*PPX13*20,Paris | Rue du Docteur Leray 10,13e Arrondissement,10 Rue du Docteur Leray 75013 Paris,48.82325,2.354296,4,60,75.0,145
+ST_FR*V75*PPX13*21,Paris | Avenue D'Ivry 58,13e Arrondissement,58 Avenue D'Ivry 75013 Paris,48.824066,2.364308,5,76,61.84,282
+ST_FR*V75*PPX13*22,Paris | avenue Edison 67,13e Arrondissement,67 Avenue Edisson 75013 PARIS,48.829895,2.3587494,3,44,56.82,211
+ST_FR*V75*PPX13*27,Paris | Rue Tolbiac 189,13e Arrondissement,189 Rue Tolbiac 75013 Paris,48.82583,2.35127,4,59,52.54,185
+ST_FR*V75*PPX14*01,Paris | Rue Broussais  32,14e Arrondissement,32 Rue Broussais 75014 Paris,48.82844,2.336613,6,91,49.45,76
+ST_FR*V75*PPX14*02,Paris | Boulevard de Port-Royal 97,14e Arrondissement,97 Boulevard de Port-Royal 75014 Paris,48.838314,2.3408663,6,90,53.33,150
+ST_FR*V75*PPX14*03,Paris | Rue des Plantes 56,14e Arrondissement,56 Rue des Plantes 75014 Paris,48.82837,2.3216963,3,45,48.89,243
+ST_FR*V75*PPX14*04,Paris | Rue Castagnou 10,14e Arrondissement,10 Rue Castagnou 75014 Paris,48.83273,2.32608,7,105,59.05,488
+ST_FR*V75*PPX14*05,Paris | Rue Boulard 1,14e Arrondissement,1 Rue Boulard 75014 Paris,48.834854,2.3297832,5,75,44.0,304
+ST_FR*V75*PPX14*06,Paris | Rue du Départ 23,14e Arrondissement,23 Rue du Départ 75014 Paris,48.842175,2.323305,6,90,60.0,421
+ST_FR*V75*PPX14*07,Paris | Rue Didot 41,14e Arrondissement,41 Rue Didot 75014 Paris,48.831856,2.3202972,4,60,58.33,389
+ST_FR*V75*PPX14*08,Paris | Boulevard Edgar Quinet 2,14e Arrondissement,2 Boulevard Edgar Quinet 75014 Paris,48.83951,2.3301675,6,91,62.64,219
+ST_FR*V75*PPX14*10,Paris | Rue Henri Barbusse 66,14e Arrondissement,66 Rue Henri Barbusse 75014 Paris,48.83912,2.337229,6,90,53.33,159
+ST_FR*V75*PPX14*11,Paris | Avenue Jean Moulin 34,14e Arrondissement,34 Avenue Jean Moulin 75014 Paris,48.82668,2.3237355,6,88,53.41,300
+ST_FR*V75*PPX14*12,Paris | Rue Raymond Losserand 145,14e Arrondissement,145 Rue Raymond Losserand 75014 Paris,48.83126,2.313088,7,106,53.77,227
+ST_FR*V75*PPX14*13,Paris | Boulevard Jourdan 26,14e Arrondissement,26 Boulevard Jourdan 75014 Paris,48.82076,2.3370783,7,105,36.19,27
+ST_FR*V75*PPX14*14,Paris | Avenue de la Porte de Montrouge 8,14e Arrondissement,8 Avenue de la Porte de Montrouge 75014 Paris,48.82306,2.322823,6,89,58.43,150
+ST_FR*V75*PPX15*01,Paris | Rue du Colonel Pierre Avia 1,15e Arrondissement,1 Rue du Colonel Pierre Avia 75015 Paris,48.8326,2.2788854,6,88,60.23,26
+ST_FR*V75*PPX15*02,Paris | Rue Lacordaire 56,15e Arrondissement,56 Rue Lacordaire 75015 Paris,48.841404,2.28136,6,89,43.82,202
+ST_FR*V75*PPX15*03,Paris | Rue Miollis 21,15e Arrondissement,21 Rue Miollis 75015 Paris,48.845806,2.3038075,7,105,49.52,268
+ST_FR*V75*PPX15*04,Paris | Rue Leblanc  19,15e Arrondissement,19 Rue Leblanc 75015 Paris,48.83984,2.273328,4,59,61.02,18
+ST_FR*V75*PPX15*05,Paris | Rue de la Croix Nivert 192,15e Arrondissement,192 Rue de la Croix Nivert 75015 Paris,48.838886,2.2892983,5,75,60.0,202
+ST_FR*V75*PPX15*06,Paris | Rue Gerbert 11,15e Arrondissement,11 Rue Gerbert 75015 Paris,48.839577,2.2986453,5,75,53.33,341
+ST_FR*V75*PPX15*07,Paris | Avenue Emile Zola 65,15e Arrondissement,65 Avenue Emile Zola 75015 Paris,48.846703,2.2844167,4,61,70.49,244
+ST_FR*V75*PPX15*08,Paris | Avenue Félix Faure 109,15e Arrondissement,109 Avenue Félix Faure 75015 Paris,48.83892,2.282485,4,59,67.8,167
+ST_FR*V75*PPX15*09,Paris | Rue Vasco de Gama  74,15e Arrondissement,74 Rue Vasco de Gama 75015 Paris,48.835426,2.2851648,4,60,60.0,181
+ST_FR*V75*PPX15*10,Paris | Place Etienne Pernet  26,15e Arrondissement,26 Place Etienne Pernet 75015 Paris,48.842594,2.2920513,6,89,75.28,266
+ST_FR*V75*PPX15*11,Paris | Rue de la Convention  75,15e Arrondissement,75 Rue de la Convention 75015 Paris,48.842567,2.2848904,4,58,37.93,240
+ST_FR*V75*PPX15*12,Paris | Rue Paul Barruel 44,15e Arrondissement,44 Rue Paul Barruel 75015 Paris,48.837364,2.3059905,6,91,51.65,194
+ST_FR*V75*PPX15*13,Paris | Rue Cotentin 29,15e Arrondissement,29 Rue Cotentin 75015 Paris,48.838547,2.312675,7,105,61.9,124
+ST_FR*V75*PPX15*14,Paris | Rue des Morillons 95,15e Arrondissement,95 Rue des Morillons 75015 Paris,48.831997,2.3048475,6,91,52.75,148
+ST_FR*V75*PPX15*15,Paris | Rue de Lourmel 79,15e Arrondissement,79 Rue de Lourmel 75015 Paris,48.845108,2.287503,4,60,71.67,277
+ST_FR*V75*PPX15*16,Paris | Rue de la Convention 171,15e Arrondissement,171 Rue de la Convention 75015 Paris,48.838314,2.2943442,5,75,60.0,300
+ST_FR*V75*PPX15*17,Paris | Avenue de Suffren 112,15e Arrondissement,112 Avenue de Suffren 75015 Paris,48.848923,2.3045475,6,90,57.78,137
+ST_FR*V75*PPX15*18,Paris | Rue de la Fédération 10,15e Arrondissement,10 Rue de la Fédération 75015 Paris,48.85482,2.2904053,6,91,50.55,90
+ST_FR*V75*PPX15*20,Paris | Rue du Docteur Finlay 43,15e Arrondissement,43 Rue du Docteur Finlay 75015 Paris,48.8512,2.2913,6,89,53.93,199
+ST_FR*V75*PPX15*21,Paris | Rue Jean Sicard 1,15e Arrondissement,1 Rue Jean Sicard 75015 Paris,48.8287,2.2989,7,105,44.76,56
+ST_FR*V75*PPX15*22,Paris | Rue Houdart de Lamotte 2,15e Arrondissement,2 Rue Houdart de Lamotte 75015 Paris,48.8407,2.2876,6,91,48.35,176
+ST_FR*V75*PPX15*23,Paris | Rue de l'Arrivée 16,15e Arrondissement,16 Rue de l'Arrivée 75015 Paris,48.8432,2.3217,6,90,54.44,439
+ST_FR*V75*PPX15*24,Paris | Boulevard de Grenelle 139,15e Arrondissement,139 Boulevard de Grenelle 75015 Paris,48.8483,2.301,5,76,61.84,265
+ST_FR*V75*PPX15*25,Paris | Rue de Cronstadt 2,15e Arrondissement,2 Rue de Cronstadt 75015 Paris,48.8349,2.3026,4,57,64.91,188
+ST_FR*V75*PPX15*26,Paris |  Avenue Émile Zola 143,15e Arrondissement,143 Avenue Émile Zola 75015 Paris,48.8472,2.2953,6,87,58.62,428
+ST_FR*V75*PPX15*27,Paris | Rue Beaugrenelle 4,15e Arrondissement,4 Rue Beaugrenelle 75015 Paris,48.8479,2.2847,4,60,63.33,206
+ST_FR*V75*PPX15*28,Paris | Rue Balard 108,15e Arrondissement,108 Rue Balard 75015 Paris,48.8373,2.2787,5,75,48.0,101
+ST_FR*V75*PPX15*29,Paris | Avenue de Suffren 78,15e Arrondissement,78 Avenue de Suffren 75015 Paris,48.851833,2.2997985,5,74,68.92,129
+ST_FR*V75*PPX15*30,Paris | Rue Olivier de Serres 3,15e Arrondissement,3 Rue Olivier de Serres 75015 Paris,48.837017,2.2986736,4,60,28.33,329
+ST_FR*V75*PPX15*31,Paris | Rue Sébastien Mercier 44,15e Arrondissement,44 Rue Sébastien Mercier 75015 Paris,48.84391,2.279693,6,91,54.95,186
+ST_FR*V75*PPX15*32,Paris | Rue Olier 15,15e Arrondissement,15 Rue Olier 75015 Paris,48.835197,2.2914295,6,91,59.34,261
+ST_FR*V75*PPX15*33,Paris | Rue de Vouillé 47,15e Arrondissement,47 Rue de Vouillé 75015 Paris,48.83389,2.3081343,4,59,57.63,147
+ST_FR*V75*PPX15*34,Paris | Rue Mademoiselle 67,15e Arrondissement,67 Rue Mademoiselle 75015 Paris,48.84348,2.2994812,5,75,68.0,296
+ST_FR*V75*PPX15*35,Paris | Avenue du Maine 4,15e Arrondissement,4 Avenue du Maine 75015 Paris,48.844707,2.3198109,6,90,67.78,356
+ST_FR*V75*PPX15*36,Paris | Boulevard Pasteur 41,15e Arrondissement,41 Boulevard Pasteur 75015 Paris,48.842644,2.313266,5,75,70.67,216
+ST_FR*V75*PPX15*37,Paris | Place du Commerce 5,15e Arrondissement,5 Place du Commerce 75015 Paris,48.84545,2.292136,5,75,49.33,383
+ST_FR*V75*PPX16*01,Paris | Rue Molitor 16,16e Arrondissement,16 Rue Molitor 75016 Paris,48.845284,2.2640333,6,89,51.69,163
+ST_FR*V75*PPX16*02,Paris | Avenue Raphaël 20,16e Arrondissement,20 Avenue Raphaël 75016 Paris,48.85926,2.267881,6,92,59.78,8
+ST_FR*V75*PPX16*03,Paris | Rue des Eaux  2,16e Arrondissement,2 Rue des Eaux 75016 Paris,48.85666,2.2856026,6,89,40.45,114
+ST_FR*V75*PPX16*04,Paris | Rue Jean de la Fontaine 42,16e Arrondissement,42 Rue Jean de la Fontaine 75016 Paris,48.850998,2.2719011,4,61,65.57,174
+ST_FR*V75*PPX16*05,Paris | Avenue de Versailles 112,16e Arrondissement,112 Avenue de Versailles 75016 Paris,48.843792,2.2698932,6,90,56.67,44
+ST_FR*V75*PPX16*06,Paris | Avenue d'Iéna  63,16e Arrondissement,63 Avenue d'Iéna 75016 Paris,48.87133,2.295196,5,75,69.33,133
+ST_FR*V75*PPX16*07,Paris | square Tolstoï 2,16e Arrondissement,2 square Tolstoï 75016 Paris,48.8531,2.261698,6,89,51.69,18
+ST_FR*V75*PPX16*08,Paris | Avenue Théophile Gauthier 14,16e Arrondissement,14 Avenue Théophile Gauthier 75016 Paris,48.850754,2.2739246,6,90,53.33,131
+ST_FR*V75*PPX16*10,Paris | Avenue de Versailles  53,16e Arrondissement,53 Avenue de Versailles 75016 Paris,48.847862,2.2745266,5,74,64.86,124
+ST_FR*V75*PPX16*11,Paris | Place des États-Unis 16,16e Arrondissement,16 Place des États-Unis 75016 Paris,48.8685,2.2927,5,75,84.0,136
+ST_FR*V75*PPX16*12,Paris | Avenue Mozart 68,16e Arrondissement,68 Avenue Mozart 75016 Paris,48.8534,2.2685,6,92,75.0,158
+ST_FR*V75*PPX16*13,Paris |  Avenue de Malakoff 115,16e Arrondissement,115 Avenue de Malakoff 75016 Paris,48.8735,2.2843,6,91,81.32,98
+ST_FR*V75*PPX16*14,Paris | Avenue Georges Mandel 42 bis,16e Arrondissement,42 bis Avenue Georges Mandel 75016 Paris,48.864,2.2806,6,91,79.12,168
+ST_FR*V75*PPX16*15,Paris | Boulevard Émile Augier 20,16e Arrondissement,20 Boulevard Émile Augier 75016 Paris,48.8603,2.274,6,93,78.49,208
+ST_FR*V75*PPX16*16,Paris | Avenue Georges Mandel 1,16e Arrondissement,1 Avenue Georges Mandel 75016 Paris,48.863,2.2858,6,93,70.97,135
+ST_FR*V75*PPX16*17,Paris | Boulevard Exelmans 77,16e Arrondissement,77 Boulevard Exelmans 75016 Paris,48.8433,2.2595,4,60,68.33,68
+ST_FR*V75*PPX16*18,Paris | Boulevard Murat 157,16e Arrondissement,157 Boulevard Murat 75016 Paris,48.8379,2.2628,6,90,57.78,159
+ST_FR*V75*PPX16*19,Paris | Avenue Marceau 1,16e Arrondissement,1 Avenue Marceau 75016 Paris,48.8655,2.2996,5,77,70.13,134
+ST_FR*V75*PPX16*20,Paris | Avenue Henri Martin 70,16e Arrondissement,70 Avenue Henri Martin 75016 Paris,48.8646,2.2754,5,76,73.68,109
+ST_FR*V75*PPX16*21,Paris | Rue d'Auteuil 55,16e Arrondissement,55 Rue d'Auteuil 75016 Paris,48.8478,2.2636,6,90,72.22,220
+ST_FR*V75*PPX16*22,Paris | Avenue Victor Hugo 60,16e Arrondissement,60 Avenue Victor Hugo 75016 Paris,48.870342,2.286851,6,91,75.82,172
+ST_FR*V75*PPX16*24,Paris | Avenue Raymond Poincaré 51,16e Arrondissement,51 Avenue Raymond Poincaré 75016 Paris,48.86697,2.2858796,6,92,82.61,293
+ST_FR*V75*PPX16*25,Paris | Rue Pétrarque 2,16e Arrondissement,2 Rue Pétrarque 75016 Paris,48.861294,2.28423,4,60,83.33,147
+ST_FR*V75*PPX16*26,Paris | Rue du Ranelagh 33,16e Arrondissement,33 Rue du Ranelagh 75016 Paris,48.853813,2.2768772,5,74,55.41,154
+ST_FR*V75*PPX16*27,Paris | Avenue Victor Hugo 180,16e Arrondissement,180 Avenue Victor Hugo 75016 Paris,48.865818,2.2762194,6,90,92.22,114
+ST_FR*V75*PPX16*28,Paris | Boulevard Delessert 23,16e Arrondissement,23 Boulevard Delessert 75016 Paris,48.85857,2.2851212,7,104,73.08,159
+ST_FR*V75*PPX16*29,Paris | Rue Rémusat 8,16e Arrondissement,8 Rue Rémusat 75016 Paris,48.847847,2.272306,6,88,39.77,120
+ST_FR*V75*PPX16*30,Paris | Rue de la Pompe 137,16e Arrondissement,137 Rue de la Pompe 75016 Paris,48.867313,2.280347,7,105,76.19,205
+ST_FR*V75*PPX16*31,Paris | Avenue Marceau  59,16e Arrondissement,59 Avenue Marceau 75016 Paris,48.869892,2.2976446,5,76,72.37,182
+ST_FR*V75*PPX16*32,Paris | 5 Rue du Lieutenant-Colonel Déport,16e Arrondissement,5 Rue du Lieutenant-Colonel Déport 75016 Paris,48.83897,2.255749,5,75,49.33,98
+ST_FR*V75*PPX16*33,Paris | Rue Cortambert 55,16e Arrondissement,55 Rue Cortambert 75016 Paris,48.860096,2.2781284,4,60,80.0,359
+ST_FR*V75*PPX16*34,Paris |  Avenue Paul Doumer 39,16e Arrondissement,39 Avenue Paul Doumer 75016 Paris,48.860744,2.2825365,4,59,67.8,173
+ST_FR*V75*PPX16*39,Paris | Av.Kléber 89,16e Arrondissement,89 Av.Kléber 75016 Paris,48.86408,2.2883,6,90,71.11,130
+ST_FR*V75*PPX16*40,Paris | Avenue Victor Hugo 93,16e Arrondissement,93 Avenue Victor Hugo 75016 Paris,48.86919,2.284743,6,89,79.78,225
+ST_FR*V75*PPX16*42,Paris | Boulevard Murat 05-07,16e Arrondissement,5-7 Boulevard Murat 75016 Paris,48.847607,2.2590032,4,61,45.9,100
+ST_FR*V75*PPX17*02,Paris | Place du Général Koënig 12,17e Arrondissement,12 Place du Général Koënig 75017 Paris,48.88112,2.284095,6,91,60.44,143
+ST_FR*V75*PPX17*03,Paris | Place Charles Fillion  22,17e Arrondissement,22 Place Charles Fillion 75017 Paris,48.888447,2.3160603,6,89,51.69,448
+ST_FR*V75*PPX17*04,Paris | Avenue de la Porte Pouchet 6,17e Arrondissement,6 Avenue de la Porte Pouchet 75017 Paris,48.897976,2.323452,5,75,36.0,41
+ST_FR*V75*PPX17*05,Paris | Rue de la Jonquière 66,17e Arrondissement,66 Rue de la Jonquière 75017 Paris,48.894165,2.3211582,4,61,40.98,217
+ST_FR*V75*PPX17*06,Paris | Rue Navier 1,18e Arrondissement,1 Rue Navier 75017 Paris,48.8955,2.3283,5,77,48.05,206
+ST_FR*V75*PPX17*07,Paris | Rue Marguerite Long 11,17e Arrondissement,11 Rue Marguerite Long 75017 Paris,48.8914,2.304,6,89,42.7,42
+ST_FR*V75*PPX17*08,Paris | Rue Legendre 126,17e Arrondissement,126 Rue Legendre 75017 Paris,48.8888,2.3222,5,76,72.37,580
+ST_FR*V75*PPX17*09,Paris | Rue des Batignolles 27,17e Arrondissement,27 Rue des Batignolles 75017 Paris,48.8847,2.3213,4,62,69.35,541
+ST_FR*V75*PPX17*10,Paris | Rue Dulong 67,17e Arrondissement,67 Rue Dulong 75017 Paris,48.8863,2.3151,5,75,68.0,523
+ST_FR*V75*PPX17*11,Paris | Rue de Courcelles 210,17e Arrondissement,210 Rue de Courcelles 75017 Paris,48.8867,2.2955,6,89,71.91,180
+ST_FR*V75*PPX17*12,Paris | Avenue de la Grande Armée 40,17e Arrondissement,40 Avenue de la Grande Armée 75017 Paris,48.876,2.2884,4,63,73.02,256
+ST_FR*V75*PPX17*13,Paris | Avenue de Clichy 181 quater,17e Arrondissement,181 quater Avenue de Clichy 75017 Paris,48.8935,2.3148,4,60,50.0,105
+ST_FR*V75*PPX17*14,Paris | Rue Georges Berger 2,17e Arrondissement,2 Rue Georges Berger 75017 Paris,48.8809,2.3099,6,91,80.22,102
+ST_FR*V75*PPX17*16,Paris | Rue Navier 47,17e Arrondissement,47 Rue Navier 75017 Paris,48.895756,2.3242009,7,105,40.95,196
+ST_FR*V75*PPX17*17,Paris | Boulevard Pereire 50,17e Arrondissement,50 Boulevard Pereire 75017 Paris,48.887695,2.3050365,4,59,61.02,132
+ST_FR*V75*PPX17*18,Paris | Avenue de Wagram 77,17e Arrondissement,77 Avenue de Wagram 75017 Paris,48.88003,2.2995074,5,77,79.22,398
+ST_FR*V75*PPX17*19,Paris | Rue Brémontier 19,17e Arrondissement,19 Rue Brémontier 75017 Paris,48.884953,2.3035011,7,105,70.48,143
+ST_FR*V75*PPX17*20,Paris | Avenue Carnot 28,17e Arrondissement,28 Avenue Carnot 75017 Paris,48.87683,2.2928,6,91,81.32,384
+ST_FR*V75*PPX17*21,Paris | Rue Brunel 42,17e Arrondissement,42 Rue Brunel 75017 Paris,48.878845,2.2878556,6,91,81.32,329
+ST_FR*V75*PPX17*22,Paris | Avenue de Niel 28,17e Arrondissement,28 Avenue de Niel 75017 Paris,48.88103,2.2956283,5,74,81.08,429
+ST_FR*V75*PPX17*23,Paris | Avenue de la Porte de Villiers 28,17e Arrondissement,28 Avenue de la Porte de Villiers 75017 Paris,48.885426,2.2849722,6,90,51.11,69
+ST_FR*V75*PPX17*25,Paris | boulevard Pereire 170,17e Arrondissement,170 boulevard Pereire 75017 Paris,48.882423,2.2922037,6,88,84.09,343
+ST_FR*V75*PPX17*64,Paris | Bd des Batignolles 92,17e Arrondissement,92 Bd des Batignolles 75017 Paris,48.881844,2.317593,3,45,40.0,513
+ST_FR*V75*PPX18*02,Paris | Rue Henri Huchard 48,18e Arrondissement,48 Rue Henri Huchard 75018 Paris,48.89919,2.330375,5,75,45.33,61
+ST_FR*V75*PPX18*03,Paris | Rue Charles Hermite 52,18e Arrondissement,52 Rue Charles Hermite 75018 Paris,48.89905,2.3649826,6,90,18.89,16
+ST_FR*V75*PPX18*04,Paris | Rue Caulaincourt 17,18e Arrondissement,17 Rue Caulaincourt 75018 Paris,48.887253,2.3330069,4,60,63.33,287
+ST_FR*V75*PPX18*05,Paris | Rue Custine 17,18e Arrondissement,17 Rue Custine 75018 Paris,48.88836,2.3480344,6,91,48.35,527
+ST_FR*V75*PPX18*06,Paris | Rue Marcadet 150,18e Arrondissement,150 Rue Marcadet 75018 Paris,48.8913,2.3385,7,104,44.23,316
+ST_FR*V75*PPX18*07,Paris | Rue Jean-François Lépine 1,18e Arrondissement,1 Rue Jean-François Lépine 75018 Paris,48.8861,2.3591,6,90,20.0,338
+ST_FR*V75*PPX18*08,Paris | Rue Championnet 28,18e Arrondissement,28 Rue Championnet 75018 Paris,48.8954,2.35,6,90,48.89,129
+ST_FR*V75*PPX18*10,Paris | Boulevard de Clichy 2,18e Arrondissement,2 Boulevard de Clichy 75018 Paris,48.8823,2.3395,5,75,9.33,627
+ST_FR*V75*PPX18*11,Paris | Rue Ravignan 1bis,18e Arrondissement,1bis Rue Ravignan 75018 Paris,48.88508,2.3375535,6,88,46.59,555
+ST_FR*V75*PPX18*12,Paris | Rue Ordener 120,18e Arrondissement,120 Rue Ordener 75018 Paris,48.893276,2.3395,5,74,48.65,277
+ST_FR*V75*PPX18*13,Paris | Rue Ramey 62,18e Arrondissement,62 Rue Ramey 75018 Paris,48.891644,2.344978,6,91,64.84,409
+ST_FR*V75*PPX18*14,Paris | Avenue Rachel 1,18e Arrondissement,1 Avenue Rachel 75018 Paris,48.884415,2.3305461,5,76,42.11,501
+ST_FR*V75*PPX18*15,Paris | Rue Marcadet 220,18e Arrondissement,220 Rue Marcadet 75018 Paris,48.892082,2.3331354,7,105,35.24,242
+ST_FR*V75*PPX18*16,Paris | Rue Sofia 16,18e Arrondissement,16 Rue Sofia 75018 Paris,48.885006,2.3475914,6,90,50.0,519
+ST_FR*V75*PPX18*17,Paris | Rue Pierre Mauroy 15,18e Arrondissement,15 Rue Pierre Mauroy 75018 Paris,48.89594,2.3579938,4,61,26.23,56
+ST_FR*V75*PPX18*18,Paris | Rue Ordener 65,18e Arrondissement,65 Rue Ordener 75018 Paris,48.891403,2.3505678,6,90,42.22,302
+ST_FR*V75*PPX19*01,Paris | Rue Botzaris 76,19e Arrondissement,76 Rue Botzaris 75019 Paris,48.879482,2.388647,4,60,56.67,77
+ST_FR*V75*PPX19*02,Paris | Avenue de Flandre 61,19e Arrondissement,61 Avenue de Flandre 75019 Paris,48.888195,2.37308,6,91,37.36,176
+ST_FR*V75*PPX19*03,Paris | Rue Jacques Duchesne 1,19e Arrondissement,1 Rue Jacques Duchesne 75019 Paris,48.898933,2.3740363,6,89,28.09,55
+ST_FR*V75*PPX19*04,Paris | Boulevard Sérurier 60,19e Arrondissement,60 Boulevard Sérurier 75019 Paris,48.88101,2.3978,3,44,36.36,63
+ST_FR*V75*PPX19*05,Paris | Rue d'Aubervilliers 126,19e Arrondissement,126 Rue d'Aubervilliers 75019 Paris,48.8917,2.3691,7,105,45.71,61
+ST_FR*V75*PPX19*06,Paris | Rue Adolphe Mille 8,19e Arrondissement,8 Rue Adolphe Mille 75019 Paris,48.8886,2.3888,6,91,52.75,154
+ST_FR*V75*PPX19*07,Paris |  Rue Botzaris 50,19e Arrondissement,50 Rue Botzaris 75019 Paris,48.8792,2.3839,7,105,39.05,52
+ST_FR*V75*PPX19*09,Paris | Rue de Botzaris 16,19e Arrondissement,16 Rue de Botzaris 75019 Paris,48.8769,2.3812,6,89,42.7,135
+ST_FR*V75*PPX19*10,Paris | Rue de Crimée 8,19e Arrondissement,8 Rue de Crimée 75019 Paris,48.8777,2.3916,5,76,28.95,185
+ST_FR*V75*PPX19*11,Paris | Rue de Crimée 82,19e Arrondissement,82 Rue de Crimée 75019 Paris,48.8824,2.3866,6,90,27.78,111
+ST_FR*V75*PPX19*13,Paris | Rue Manin 159,19e Arrondissement,159 Rue Manin 75019 Paris,48.886097,2.3936,6,88,39.77,146
+ST_FR*V75*PPX19*15,Paris | Avenue de la Porte d'Aubervilliers 10,19e Arrondissement,10 Avenue de la Porte d'Aubervilliers 75019 Paris,48.899334,2.371162,6,90,16.67,53
+ST_FR*V75*PPX19*16,Paris | Rue Manin 1,19e Arrondissement,1 Rue Manin 75019 Paris,48.8766,2.3790176,4,60,45.0,131
+ST_FR*V75*PPX20*01,Paris | Rue de la Plaine 25,20e Arrondissement,25 Rue de la Plaine 75020 Paris,48.85006,2.4019644,6,90,45.56,290
+ST_FR*V75*PPX20*02,Paris | Rue de Belleville 265,20e Arrondissement,265 Rue de Belleville 75020 Paris,48.87559,2.399738,7,105,27.62,120
+ST_FR*V75*PPX20*03,Paris | Rue Sorbier  14,20e Arrondissement,14 Rue Sorbier 75020 Paris,48.86732,2.3906963,6,89,15.73,166
+ST_FR*V75*PPX20*04,Paris | bis Rue du Capitaine Ferber 5,20e Arrondissement,5 bis Rue du Capitaine Ferber 75020 Paris,48.86536,2.405207,6,91,39.56,110
+ST_FR*V75*PPX20*05,Paris | Boulevard de Charonne 158,20e Arrondissement,158 Boulevard de Charonne 75020 Paris,48.856915,2.3941433,6,91,37.36,176
+ST_FR*V75*PPX20*06,Paris | Rue des Couronnes 44,20e Arrondissement,44 Rue des Couronnes 75020 Paris,48.869877,2.3833184,6,91,29.67,341
+ST_FR*V75*PPX20*07,Paris | Rue de Bagnolet 142,20e Arrondissement,142 Rue de Bagnolet 75020 Paris,48.86143,2.4056437,6,91,45.05,94
+ST_FR*V75*PPX20*08,Paris | Rue Monte Cristo 24,20e Arrondissement,24 Rue Monte Cristo 75020 Paris,48.855225,2.3984911,6,90,36.67,197
+ST_FR*V75*PPX20*09,Paris | Rue Guébriant 6,20e Arrondissement,6 Rue Guébriant 75020 Paris,48.8731,2.4092,6,91,42.86,32
+ST_FR*V75*PPX20*10,Paris | Rue des Couronnes 2,20e Arrondissement,2 Rue des Couronnes 75020 Paris,48.8692,2.3809,5,77,31.17,412
+ST_FR*V75*PPX20*11,Paris | Rue de Lagny 117,20e Arrondissement,117 Rue de Lagny 75020 Paris,48.8492,2.4133,6,93,36.56,43
+ST_FR*V75*PPX20*12,Paris | Boulevard de Charonne 52,20e Arrondissement,52 Boulevard de Charonne 75020 Paris,48.8519,2.3982,6,90,47.78,276
+ST_FR*V75*PPX20*13,Paris | Rue Frédéric Loliée 5,20e Arrondissement,5 Rue Frédéric Loliée 75020 Paris,48.8495,2.4062,5,76,52.63,163
+ST_FR*V75*PPX20*14,Paris | Boulevard Mortier 15,20e Arrondissement,15 Boulevard Mortier 75020 Paris,48.8657,2.4087,5,75,54.67,76
+ST_FR*V75*PPX20*15,Paris | Rue des Pyrénées 356,20e Arrondissement,356 Rue des Pyrénées 75020 Paris,48.87387,2.3864658,6,90,38.89,382
+ST_FR*V75*PPX20*16,Paris | Rue du Télégraphe 16,20e Arrondissement,16 Rue du Télégraphe 75020 Paris,48.87233,2.39951,5,75,30.67,120
+ST_FR*V75*PPX20*17,Paris | Rue Pelleport 108,20e Arrondissement,105 Rue Pelleport 75020 Paris,48.870655,2.3991733,4,59,50.85,164
+ST_FR*V75*PPX20*18,Paris | Rue Sorbier 40,20e Arrondissement,40 Rue Sorbier 75020 Paris,48.865685,2.392972,5,74,27.03,188
+ST_FR*V75*PPX20*19,Paris | Rue des Pyrénées 137,20e Arrondissement,137 Rue des Pyrénées 75020 Paris,48.85844,2.402911,6,92,32.61,145
+ST_FR*V75*PPX20*20,Paris | Rue Pelleport 86,20e Arrondissement,86 Rue Pelleport 75020 Paris,48.867603,2.4021437,4,62,48.39,204
+ST_FR*V75*PPX20*21,Paris | rue Frédérick Lemaître 5,20e Arrondissement,5 rue Frédérick Lemaître 75020 Paris,48.873646,2.3911798,6,90,27.78,339
+ST_FR*V75*PX05*14,Paris | Rue Claude Bernard 36,05e Arrondissement,36 rue Claude bernard 75005 PARIS,48.839592,2.3480084,5,74,55.41,399
+ST_FR*V75*PX12*19,Paris | Rue Abel 7-9,12e Arrondissement,7 rue Abel 75012 PARIS,48.846645,2.3747718,5,74,58.11,431
