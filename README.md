@@ -34,11 +34,25 @@ Analyse diagnostique, temporelle, relationnelle et prédictive des points de cha
 Visuels:
 
 <img width="1800" height="825" alt="1_belib_occ_semaine_vs_weekend" src="https://github.com/user-attachments/assets/a7179705-13ff-462c-b184-bebc1bde00a0" />
+
 <img width="2100" height="825" alt="2_belib_vs_trafic_routier" src="https://github.com/user-attachments/assets/7b95aab7-87e7-43d5-a2bb-64b0b0cc7fc9" />
+
 <img width="1350" height="825" alt="4_croisement_geo_belib_trafic_500m" src="https://github.com/user-attachments/assets/9d6720fa-fade-4591-99b5-bcb119b1993b" />
+
 <img width="1350" height="825" alt="8_correlation_commerces_occupation" src="https://github.com/user-attachments/assets/ed6322fc-2168-4fcb-afb1-c4f705d04dbf" />
+
 <img width="1916" height="1057" alt="Capture carto" src="https://github.com/user-attachments/assets/b3d8b3f2-bff2-4225-a5b8-0114db23293d" />
-<img width="1311" height="779" alt="Capture PBI" src="https://github.com/user-attachments/assets/70a7050e-5bef-4477-8f44-2f4d8fe285ad" />
+
+<img width="1360" height="793" alt="Vue d&#39;ensemble" src="https://github.com/user-attachments/assets/dd08ec5b-5de3-4de8-a7cc-1597ee16ab5a" />
+
+<img width="1374" height="794" alt="Correlation trafic routier" src="https://github.com/user-attachments/assets/b0ece781-90e1-4fb5-b2c5-3ee58719a72e" />
+
+<img width="1325" height="785" alt="Correlation commerces 400m" src="https://github.com/user-attachments/assets/e3ef76f2-17db-43a5-a9f7-0c367e0996ae" />
+
+<img width="1358" height="797" alt="Perf ML" src="https://github.com/user-attachments/assets/02ada351-1fdc-467c-9aed-fc6352de0c0f" />
+
+
+
 
 
 
