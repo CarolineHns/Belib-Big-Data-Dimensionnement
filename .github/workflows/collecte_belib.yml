@@ -1,7 +1,7 @@
 name: Collecte Snapshots Belib
 
 on:
-  schedule:
+  #schedule:
     # Exécution toutes les heures (UTC)
     - cron: '0 * * * *'
   workflow_dispatch: # Permet aussi de lancer manuellement depuis GitHub
