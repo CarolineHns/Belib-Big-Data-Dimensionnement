@@ -16,6 +16,15 @@ Analyse diagnostique, temporelle, relationnelle et prédictive des points de cha
 
 ---
 
+## Sources des données utilisées:
+
+https://opendata.paris.fr/explore/assets/belib-points-de-recharge-pour-vehicules-electriques-donnees-statiques/
+https://opendata.paris.fr/explore/assets/belib-points-de-recharge-pour-vehicules-electriques-disponibilite-temps-reel/
+https://opendata.paris.fr/explore/assets/comptages-routiers-permanents/
+https://www.openstreetmap.fr/donnees/
+
+---
+
 ## Structure du dépôt
 
 - `.github/workflows/collecte_belib.yml` : Workflow GitHub Actions pour la collecte automatisée des snapshots
